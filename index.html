@@ -3,157 +3,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Everything About Poodles</title>
+  <title>My Poodle Page</title>
   <style>
     * { box-sizing: border-box; }
-
     body {
       margin: 0;
-      background: #fffaf3;
-      color: #29223a;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
+      color: #302544;
+      background: #fffaf2;
+      font-family: Arial, sans-serif;
+      line-height: 1.65;
     }
-
     header {
-      padding: 28px 20px;
-      background: #ddd2f5;
+      padding: 38px 20px;
+      background: #e8dcff;
       text-align: center;
     }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(2.2rem, 7vw, 4rem);
-    }
-
-    header p {
-      max-width: 650px;
-      margin: 10px auto 0;
-      font-size: 1.15rem;
-    }
-
-    main {
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 20px;
-    }
-
-    article {
+    h1 { margin: 0; color: #623e91; font-size: clamp(2.4rem, 7vw, 4rem); }
+    header p { max-width: 650px; margin: 10px auto 0; font-size: 1.15rem; }
+    main { max-width: 900px; margin: auto; padding: 20px; }
+    section {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 30px;
       align-items: center;
-      margin: 55px 0;
+      gap: 25px;
+      margin: 38px 0;
+      padding: 22px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 5px 18px #3a24500e;
     }
-
-    article:nth-child(even) .text {
-      order: 2;
-    }
-
-    article:nth-child(even) img {
-      order: 1;
-    }
-
-    h2 {
-      margin-top: 0;
-      color: #7046a4;
-      font-size: clamp(1.7rem, 4vw, 2.6rem);
-    }
-
+    section:nth-child(even) img { order: 2; }
+    h2 { margin: 0 0 8px; color: #7048a5; }
+    p { margin: 8px 0; }
     img {
       display: block;
       width: 100%;
-      height: 360px;
+      height: 280px;
       object-fit: cover;
-      border: 8px solid white;
-      border-radius: 24px;
-      box-shadow: 0 10px 25px rgba(73, 53, 92, 0.18);
+      border-radius: 15px;
     }
-
-    .fact-box {
-      margin: 45px 0;
-      padding: 25px;
+    .last-note {
+      display: block;
+      padding: 24px;
       background: #dff4e8;
-      border-radius: 20px;
       text-align: center;
     }
-
-    .fact-box h2 { margin-bottom: 8px; }
-
-    footer {
-      padding: 22px;
-      background: #29223a;
-      color: white;
-      text-align: center;
-    }
-
-    @media (max-width: 700px) {
-      article,
-      article:nth-child(even) {
-        grid-template-columns: 1fr;
-        margin: 38px 0;
-      }
-
-      article:nth-child(even) .text,
-      article:nth-child(even) img {
-        order: initial;
-      }
-
-      img { height: 280px; }
+    footer { padding: 20px; background: #302544; color: white; text-align: center; }
+    @media (max-width: 650px) {
+      section { grid-template-columns: 1fr; }
+      section:nth-child(even) img { order: 0; }
+      img { height: 240px; }
     }
   </style>
 </head>
 <body>
   <header>
-    <h1>Poodles!</h1>
-    <p>Poodles are smart, playful, and easy to recognize because of their curly coats.</p>
+    <h1>My Poodle Page 🐩</h1>
+    <p>Hi! This is my page about poodles. I think they are really cute and clever dogs.</p>
   </header>
 
   <main>
-    <article>
-      <div class="text">
-        <h2>What are poodles like?</h2>
-        <p>Poodles are dogs from the working dog group. They are known for being intelligent and fast learners. Poodles can learn tricks, follow commands, and enjoy spending time with people.</p>
-        <p>They are also active dogs. They usually need games, walks, and other fun activities every day.</p>
+    <section>
+      <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?auto=format&fit=crop&w=900&q=85" alt="A cute dog outside">
+      <div>
+        <h2>What is a poodle?</h2>
+        <p>A poodle is a kind of dog. Poodles are known for their curly hair. They can be black, white, brown, or other colours.</p>
+        <p>I like how fluffy they look!</p>
       </div>
-      <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?auto=format&fit=crop&w=900&q=85" alt="A happy poodle standing outside">
-    </article>
+    </section>
 
-    <article>
-      <div class="text">
-        <h2>Curly fur</h2>
-        <p>A poodle has a curly, thick coat. The coat does not usually fall out like the fur of many other dogs. It grows longer and can become tangled.</p>
-        <p>Poodles need regular brushing and visits to a groomer. This keeps their coat clean, healthy, and comfortable.</p>
+    <section>
+      <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=900&q=85" alt="A fluffy dog sitting in the grass">
+      <div>
+        <h2>Poodles are smart</h2>
+        <p>Poodles can learn things quickly. They can learn tricks, like sitting or fetching a ball. They also need walks and games so they do not get bored.</p>
       </div>
-      <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=900&q=85" alt="A fluffy curly-haired dog">
-    </article>
+    </section>
 
-    <article>
-      <div class="text">
-        <h2>Three sizes</h2>
-        <p>There are three main poodle sizes: Standard, Miniature, and Toy.</p>
-        <p>Standard Poodles are the largest. Miniature Poodles are smaller, and Toy Poodles are the smallest. Even though they have different sizes, all poodles need love and good care.</p>
+    <section>
+      <img src="https://images.unsplash.com/photo-1597633544424-4da83804df40?auto=format&fit=crop&w=900&q=85" alt="A small fluffy dog looking at the camera">
+      <div>
+        <h2>Big and small poodles</h2>
+        <p>Poodles come in different sizes. Standard poodles are big. Miniature poodles are smaller, and Toy poodles are very small.</p>
+        <p>They all need food, water, exercise, and lots of care.</p>
       </div>
-      <img src="https://images.unsplash.com/photo-1597633544424-4da83804df40?auto=format&fit=crop&w=900&q=85" alt="A small poodle looking at the camera">
-    </article>
+    </section>
 
-    <div class="fact-box">
-      <h2>Fun fact</h2>
-      <p>Poodles were once used as water retrievers. That means they helped people find and bring back things from the water.</p>
-    </div>
-
-    <article>
-      <div class="text">
-        <h2>Taking care of a poodle</h2>
-        <p>A poodle needs fresh water, good food, and a safe place to sleep. It also needs exercise and play.</p>
-        <p>Poodles need regular grooming and check-ups with a vet. Dogs are a big responsibility, so they need patient adults to help take care of them.</p>
+    <section>
+      <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=900&q=85" alt="A dog spending time with a person">
+      <div>
+        <h2>Looking after a poodle</h2>
+        <p>Poodles need to be brushed because their curly hair can get tangled. They also need healthy food, clean water, and visits to the vet.</p>
+        <p>A dog is a big responsibility. The whole family has to help take care of it.</p>
       </div>
-      <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=900&q=85" alt="A dog relaxing with its owner">
-    </article>
+    </section>
+
+    <section class="last-note">
+      <h2>One fun fact</h2>
+      <p>Poodles were first bred to help people get things out of the water. I did not know that before!</p>
+    </section>
   </main>
 
   <footer>
-    <p>Thank you for learning about poodles!</p>
+    <p>Thanks for reading my page about poodles! 🐾</p>
+    <p>Photos: <a href="https://unsplash.com/" style="color: white;">Unsplash</a></p>
   </footer>
 </body>
 </html>
